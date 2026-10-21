@@ -1,0 +1,27 @@
+# ===== Obsidian 本地配置 & 缓存（绝不入版本库） =====
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+
+# ===== 临时草稿（一次性思考稿，不进 GitHub） =====
+scratch/
+
+# ===== 原始素材（默认保留以便溯源/备份；若要彻底忽略，删掉下面注释） =====
+# raw/
+
+# ===== 大附件 / 二进制（按需放行，避免仓库膨胀） =====
+*.pdf
+*.zip
+*.docx
+*.pptx
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# ===== 编辑器 & 系统 =====
+*.swp
+.idea/
+.vscode/
