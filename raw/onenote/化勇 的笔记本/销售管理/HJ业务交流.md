@@ -1,6 +1,6 @@
 ---
 onenote-id: 0-8a7e47b45c4445d495ac4a725684bcf3!1-21DC731E9AB5442D!999
-status: 待提纯
+status: 已提纯
 tags: [imported, onenote]
 source: OneNote导入
 ---
