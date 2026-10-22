@@ -25,3 +25,6 @@ scratch/
 *.swp
 .idea/
 .vscode/
+
+# ===== OneNote 导入附件（本地保留，不进版本库，保持仓库精简） =====
+raw/onenote/_attachments/

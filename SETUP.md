@@ -97,3 +97,10 @@
 1. 通读 `raw/onenote/`，给要处理的笔记打 `status="待提纯"`（或套 `raw素材.md` 模板重存一份带 frontmatter 的）。
 2. 用首页仪表盘「OneNote 导入待整理」清单，**逐篇提纯**：复制有价值结论 → 用 `知识卡片.md` 模板落成 `docs/` 定稿卡片，`source` 指回 raw 原文。
 3. 提纯完的 raw 原件保留溯源即可。
+
+### 导入后目录整理（实测）
+Obsidian Importer 实际会在 vault 根目录生成 `OneNote/` 文件夹，并把图片/PDF 等附件**散落在根目录**。导入完成后请先做如下收拢（本仓库已代你执行过一次）：
+- `OneNote/*` → 移动到 `raw/onenote/`（保留笔记本/分区层级）；
+- 根目录散落的附件（`*.tif/*.bin/*.png/*.pdf` 等）→ 移动到 `raw/onenote/_attachments/`；
+- `.gitignore` 已忽略 `raw/onenote/_attachments/`，附件只留本地、不进版本库（避免多 MB 的 tif/bin 撑爆仓库）；如需把图片也提交到 GitHub，删除该忽略行或 `git add -f`。
+- 导入笔记默认只有 `onenote-id` frontmatter，本仓库已批量补 `status: 待提纯 / tags: [imported, onenote] / source: OneNote导入`，使首页仪表盘「待提纯」清单能直接排队。
