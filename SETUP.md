@@ -11,7 +11,7 @@
 | 4 | **Dataview** | 查询 `status="待提纯"` 等，仪表盘批量管理素材 |
 | 5 | **Advanced Tables** | 运费测算表、业务表格友好 |
 
-## 二、Obsidian 基础设置
+二、Obsidian 基础设置
 
 - 文件与链接 → 新建笔记默认位置：`docs/`
 - 文件与链接 → 新附件默认保存位置：`assets/${filename}`
@@ -63,3 +63,37 @@
 > 含义：
 > - 这台机器直接享受上述预置配置；
 > - 换电脑 / 重新 clone 后，`.obsidian` 不会跟着来，需要：① 在社区插件市场重装插件；② 按本指南「三、四」节在 GUI 重新设置，或把这两份 `data.json` 手动复制到新机器的 `.obsidian/plugins/<插件id>/` 下。
+
+## 八、从 OneNote 一次性导入
+
+目标：把 OneNote 笔记本转成 Markdown，先落进 `raw/onenote/`（原料区，与手写 raw 区分），再按 raw→docs 流程提纯。
+
+### 前置
+- 已装并启用 **Importer** 插件（本仓库已预装 `obsidian-importer`）。
+- 笔记本需满足其一：① 个人 Microsoft 账号、已同步到 OneDrive；或 ② 有 Windows 桌面版可导出 `.onepkg`。
+
+### 路线 A（Mac 推荐，无需 Windows）
+1. 命令面板（Cmd+P）→ `Importer: Open importer`。
+2. 文件格式选 **Microsoft OneNote** → 点「登录」，浏览器跳转 Microsoft 授权 → 允许。
+3. 勾选要导入的分区（笔记本 / 分区 / 页都会列出）。
+4. **输出文件夹**设为 `raw/onenote/`。
+5. 点 Import，等完成。
+- 分区 → 文件夹，页 → Markdown 笔记；图片存为附件并自动链接。
+- 大笔记本**分区分批导入**，避免超时漏页。
+
+### 路线 B（工作/学校账号 · 未同步 OneDrive · 想离线）
+1. 在 **OneNote for Windows 桌面版**（Microsoft 365 自带）→ 文件 → 导出 → 当前：笔记本 → 格式：OneNote 包 (*.onepkg)。
+2. 回到 Obsidian Importer → 文件格式选 OneNote → 选 `.onepkg` / `.one` 文件导入（无需登录）。
+3. 同样输出到 `raw/onenote/`。
+
+### 限制与坑（先心里有数）
+- 仅支持**本人拥有**的笔记本；他人共享本不支持；工作/学校账号可能需组织审批（Importer 内点「使用工作或学校访问」重登）。
+- 锁定分区需先在 OneNote 解锁才可见。
+- **页面互链不会自动变 wikilink**，跨页引用可能要手修。
+- 手写 / 自由画布 → 转为图片（Importer 以 SVG 保留可见），空间排版丢失。
+- 复杂表格可能需手修。
+
+### 导入后「整理完毕」三步走
+1. 通读 `raw/onenote/`，给要处理的笔记打 `status="待提纯"`（或套 `raw素材.md` 模板重存一份带 frontmatter 的）。
+2. 用首页仪表盘「OneNote 导入待整理」清单，**逐篇提纯**：复制有价值结论 → 用 `知识卡片.md` 模板落成 `docs/` 定稿卡片，`source` 指回 raw 原文。
+3. 提纯完的 raw 原件保留溯源即可。
