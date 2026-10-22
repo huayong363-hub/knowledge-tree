@@ -1,0 +1,131 @@
+=== MERGE START 2026-10-22 21:11:19.496744 ===
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【1】目标与激励/2024年目标
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【1】目标与激励/2025年目标
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project6：出库单二次打印
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project1：日清日结
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/自有车
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project3：自带车司机
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project8：指挥调度系统
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project5：越库流程
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project4：物流生产计件
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project2：司机客服
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project5：客退逆向流程
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【2】物流重点项目（费用、设备、效率、计件…）/project7：笼车规划专项
+EXCLUDED (duplicate, kept fuller/non-(1)): 【3】组织能力建设（岗位、激励、攀登、培训…）/【4】攀登计划(1)
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【3】组织能力建设（岗位、激励、攀登、培训…）/【4】攀登计划
+EXCLUDED (duplicate, kept fuller/non-(1)): 【3】组织能力建设（岗位、激励、攀登、培训…）/【1】省区物流各岗位职责说明书（2024年1月版）
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【3】组织能力建设（岗位、激励、攀登、培训…）/【1】省区物流各岗位职责说明书（2024年1月版）
+EXCLUDED (duplicate, kept fuller/non-(1)): 【3】组织能力建设（岗位、激励、攀登、培训…）/【3】物流培训(1)
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【3】组织能力建设（岗位、激励、攀登、培训…）/【3】物流培训
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【3】组织能力建设（岗位、激励、攀登、培训…）/物流周例会（周例会报告、省区分享、会议纪要、经验萃取与采蜜）
+EXCLUDED (duplicate, kept fuller/non-(1)): 【3】组织能力建设（岗位、激励、攀登、培训…）/【6】人效提升
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【3】组织能力建设（岗位、激励、攀登、培训…）/【6】人效提升
+EXCLUDED (duplicate, kept fuller/non-(1)): 【3】组织能力建设（岗位、激励、攀登、培训…）/【2】总部物流各岗位职责说明书（2024年5月版）
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【3】组织能力建设（岗位、激励、攀登、培训…）/【2】总部物流各岗位职责说明书（2024年5月版）
+EXCLUDED (system-polluted, 23G junk): 【3】组织能力建设（岗位、激励、攀登、培训…）/【5】荣誉激励
+SKIP (exists): /Users/chenhuayong/Documents/知识体系树/旧架构-物流知识库/【3】组织能力建设（岗位、激励、攀登、培训…）/【5】荣誉激励
+COPIED file: B端客退商品管理制度（签发版）.pdf
+COPIED file: 【指引】收货上架操作.pdf
+COPIED file: 低值易耗品管理规范.pdf
+COPIED file: .DS_Store
+COPIED file: 彩食鲜内购定价规则和流程.pdf
+COPIED file: 彩食鲜物流收货管理制度（签发版）.pdf
+COPIED file: 物流中心物资耗材共享资源库（需求城市可调拨）每月更新.url
+COPIED file: 彩食鲜商品存储规范_2023年8月.pdf
+COPIED file: CSX-CWZX-2022-006-永辉彩食鲜发展有限公司M端商超交易规范.pdf
+COPIED file: 冻库管理规定.docx
+COPIED file: 彩食鲜周转物资盘点模板（4月更新）.xls
+COPIED file: 现场管理规范-标识清单.xlsx
+COPIED file: 彩食鲜冷链规划管控方案_v4.0_2022.3.29.pdf
+COPIED file: 直送业务销售订单管理规范V1.0.docx
+COPIED file: CSX-CWZX-2022-002-永辉彩食鲜发展有限公司入库原始单据管理规定 发文版.pdf
+COPIED file: 7月14日仓储模块业务操作培训.pdf
+COPIED file: 物流装卸服务规范-CSX-WL-2022-006.pdf
+COPIED file: 【指引】盘点计划使用.pdf
+COPIED file: 【商品库存管理】供应链&物流职责边界说明_2022年.pdf
+COPIED file: 车间商品交付及物流投线规范_10.10.pdf
+COPIED file: CSX-CWZX-2022-005-永辉彩食鲜发展有限公司库内领用、报损、盘点制度-签发版.pdf
+COPIED file: 物资管理岗核心职责培训材料.pptx
+COPIED file: 彩食鲜周转筐管理制度.pdf
+COPIED: 月度盘点模板 -> 月度盘点模板
+COPIED: 物流收货标准（2024版） -> 物流收货标准（2024版）
+COPIED: 收货 -> 收货
+COPIED: 物流作业口诀 -> 物流作业口诀
+COPIED: 仓储日常培训 -> 仓储日常培训
+COPIED: 生鲜损耗管理 -> 生鲜损耗管理
+COPIED: 签收共享 -> 签收共享
+COPIED: 物流客诉 -> 物流客诉
+COPIED file: 配送客诉汇总分析.xlsx
+COPIED file: .DS_Store
+COPIED file: 自营合作模式方案对比12.14.xlsx
+COPIED file: 【2024版】彩食鲜物流司机客服激励方案.pdf
+COPIED file: 司机评价体系8.8-终版2.pptx
+COPIED file: 彩食鲜司机培训手册.pptx
+COPIED file: 【CSX 物流】配送行业服务标准 2025.12.7.pdf
+COPIED file: CSX-CW-2023-001-永辉彩食鲜发展有限公司运费结算管理制度-发布版本.pdf
+COPIED file: 彩食鲜冷链规划管控方案_v4.0_2022.3.29.pdf
+COPIED file: 物流共享中心 & 省区发运 职责切分表.xlsx
+COPIED file: 装卸标准.pptx
+COPIED file: 物流服务显性化.pptx
+COPIED file: 【2】彩食鲜配送流程服务标准_2022.10.14.pptx
+COPIED file: 配送关键控制节点应对指引.pptx
+COPIED file: 【2024版】彩食鲜物流司机自带车标准合同.pdf
+COPIED file: 【1】彩食鲜司机APP操作手册_2022.10.14.pptx
+COPIED file: 自带车司机管理标准1.31.url
+COPIED: 五星送货服务 -> 五星送货服务
+COPIED: 配送培训与司机激励 -> 配送培训与司机激励
+COPIED: 承运商引入与汰换 -> 承运商引入与汰换
+COPIED: 彩食鲜物流承运商服务承诺书及评分表（2022版） -> 彩食鲜物流承运商服务承诺书及评分表（2022版）
+COPIED: 运输合同模板 -> 运输合同模板
+COPIED file: 【2022.10.26】仓储模块新功能及管理要求培训.pdf
+COPIED file: 越库流程作业指导文件.pdf
+COPIED file: 7月15日仓储新上线功能培训.pdf
+COPIED file: iData PDA日常使用操作手册（2023年9月）.pptx
+COPIED file: 【2024.8版】物流系统操作指引.url
+COPIED file: 生鲜损耗线上化功能培训_23.12.20.pptx
+COPIED file: 客户效期指定分配配置操作指引.pdf
+COPIED file: 重定位方案确认.pptx
+COPIED file: 委外自动退供配置及手动发起退供申请.pdf
+COPIED file: 实物退货职责交接.pdf
+COPIED file: WMS线上培训24.3.29.pdf
+COPIED file: 仓储系统相关功能培训（退供储位拆分、收货效期录入优化、字母码库存分配规则优化）_8.24.pptx
+COPIED file: 【2023.12.22】彩食鲜物流系统操作手册.pptx
+COPIED file: 退货流程（核实、买赔、部分退供）操作文档 -精简版 副本.url
+COPIED file: 物流收货扣重及采购异常审批交互.pdf
+COPIED file: 供应商到仓签到.pptx
+COPIED: 流程SOP -> 流程SOP
+COPIED file: .DS_Store
+COPIED file: 京东代发仓履约收费标准.url
+COPIED file: 福利物流履约成本管控规则.url
+COPIED: 包材订购指引 -> 包材订购指引
+COPIED: 系统流程制度 -> 系统流程制度
+COPIED: 拣货打包视频 -> 拣货打包视频
+COPIED file: .DS_Store
+COPIED: 食安 -> 食安
+COPIED: 市场品牌资源库 -> 市场品牌资源库
+COPIED: 行政 -> 行政
+COPIED: 科技中心 -> 科技中心
+COPIED: 产品运营 -> 产品运营
+COPIED: 供应链 -> 供应链
+COPIED: 销售支持 -> 销售支持
+COPIED: 车间工厂 -> 车间工厂
+COPIED file: 【CSXZB-WL-SC-2021-020】彩食鲜物流安全管理手册_v1_5.10.docx
+COPIED file: 彩食鲜员工安全教育培训-2021.6.pdf
+COPIED file: 附件1：安全承诺书.docx
+COPIED file: 附件2：彩食鲜道路货物运输安全管理制度_V1.0.docx
+COPIED file: 彩食鲜道路货物运输安全管理制度_V1.0_4.2.pdf
+COPIED file: 附件3：承运商安全管理评估表.docx
+COPIED file: 附件4：安全培训记录归档表.xlsx
+COPIED file: 彩食鲜物流自查自纠工具list_v6.0版_2022.10.20.xlsx
+COPIED file: 【2024版】配送运营飞行稽核v1.0.xlsx
+COPIED file: 【CSXZB-WL-ZD-2020-001】彩食鲜物流管理审计制度v2.0_1.27.pdf
+COPIED file: 【XX物流中心】彩食鲜物流管理审计模板v5.1.xlsx
+COPIED file: 食安标准-物流自检自查清单-2025年版.xlsx
+COPIED file: 【2024版】仓储运营飞检清单v1.0.xlsx.xlsx
+COPIED index: 🌳 物流知识框架.md
+COPIED index: 📋 物流知识库 - 详细清单.md
+COPIED index: 📖 知识库导航-START_HERE.md
+COPIED index: 📚 物流知识库 - 总索引.md
+WROTE README.md
+DEST total files: 2193
+=== MERGE DONE ===
