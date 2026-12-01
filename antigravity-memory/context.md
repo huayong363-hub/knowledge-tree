@@ -14,4 +14,4 @@
   - `旧架构-物流知识库/`：旧库索引与框架（引用时核对时效）
   - `claude-memory/`、`codex-memory/`、`deepseek-memory/`：其他 AI 助手的只读记忆镜像（可参考上下文，不可修改）
   - `antigravity-memory/`：本目录，由 Antigravity 维护并同步回 GitHub
-- **定时同步**：按用户要求配置 Antigravity 每日后台定时同步任务（具体时间在确认后写入本文件）。
+- **定时同步**：Antigravity 后台自动化任务 `Daily Knowledge Tree Sync`（`daily-knowledge-tree-sync`），每天 12:00（`Asia/Shanghai`）自动快进拉取 `origin/main` 并按需提交推送 `antigravity-memory/` 实质变更。
