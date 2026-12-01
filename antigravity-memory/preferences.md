@@ -8,6 +8,7 @@
 - [stated] 在固定本地路径 `/Users/chenhuayong/knowledge-tree` 维护一份独立克隆副本供 Antigravity 专用。
 - [stated] 采用读写双向模式：全局检索知识库，并维护独立的 `antigravity-memory/` 目录备份 Antigravity 中确认的长期记忆到 GitHub。
 - [stated] 启用每日定时自动同步任务，自动拉取最新知识库并按需同步记忆。
+- [stated] 在 PC 本地 Antigravity 对话中，只要涉及物流业务、制度、SOP、指标或组织管理主题，即使未显式提及“知识库”，也先自动检索 `knowledge-tree` 并在回答中显式标注引用来源（卡片标题与文件路径）。
 
 ## 项目发版与协作约定（物流规划平台 waretran）
 
